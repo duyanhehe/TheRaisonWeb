@@ -1,22 +1,24 @@
-import BrandStory from './components/BrandStory'
-import CollectionSection from './components/CollectionSection'
-import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
+import ProductShowcase from './components/ProductShowcase'
+import Simulator from './components/Simulator'
+import Features from './components/Features'
+import Specs from './components/Specs'
+import Impact from './components/Impact'
 import Newsletter from './components/Newsletter'
-import ProductGrid from './components/ProductGrid'
-import { collections } from './data/collections'
-import { products } from './data/products'
+import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#faf9f6] text-stone-950">
+    <div className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] selection:bg-[#dfb76c]/30 selection:text-[#1c1915]">
       <Header />
       <main>
         <Hero />
-        <CollectionSection collections={collections} />
-        <ProductGrid products={products} />
-        <BrandStory />
+        <ProductShowcase />
+        <Simulator />
+        <Features />
+        <Specs />
+        <Impact />
         <Newsletter />
       </main>
       <Footer />
@@ -25,3 +27,4 @@ function App() {
 }
 
 export default App
+
